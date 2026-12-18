@@ -1,0 +1,36 @@
+{
+  "scenario": "outage",
+  "fictional": true,
+  "items": [
+    {
+      "id": "mayak",
+      "name": "Маяк",
+      "price": 1380,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "hours": "09:00–21:00",
+      "status": "ok"
+    },
+    {
+      "id": "punkt",
+      "name": "Пункт",
+      "price": null,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "hours": "08:00–22:00",
+      "status": "unavailable"
+    },
+    {
+      "id": "sosny",
+      "name": "Сосны",
+      "price": 900,
+      "currency": "RUB",
+      "unit": "день",
+      "available": false,
+      "hours": "09:00–20:00",
+      "status": "ok"
+    }
+  ]
+}

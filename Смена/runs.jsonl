@@ -1,0 +1,4 @@
+{"run_id":"run-20261218142539-0fq7","phase":"baseline","checked_at":"2026-12-18T14:25:39.397Z","sources_ok":3,"sources_total":3,"events":0}
+{"run_id":"run-20261218142555-nopm","phase":"changed","checked_at":"2026-12-18T14:25:56.102Z","sources_ok":3,"sources_total":3,"events":2}
+{"run_id":"run-20261218142626-pmg0","phase":"repeat_changed","checked_at":"2026-12-18T14:26:26.779Z","sources_ok":3,"sources_total":3,"events":0}
+{"run_id":"run-20261218142627-boti","phase":"outage","checked_at":"2026-12-18T14:26:27.121Z","sources_ok":2,"sources_total":3,"events":1}

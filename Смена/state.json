@@ -1,0 +1,28 @@
+{
+  "lastSuccessful": {
+    "mayak": {
+      "price": 1380,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "checked_at": "2026-12-18T14:26:27.112Z",
+      "run_id": "run-20261218142627-boti"
+    },
+    "punkt": {
+      "price": 1560,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "checked_at": "2026-12-18T14:26:26.774Z",
+      "run_id": "run-20261218142626-pmg0"
+    },
+    "sosny": {
+      "price": 900,
+      "currency": "RUB",
+      "unit": "день",
+      "available": false,
+      "checked_at": "2026-12-18T14:26:27.121Z",
+      "run_id": "run-20261218142627-boti"
+    }
+  }
+}

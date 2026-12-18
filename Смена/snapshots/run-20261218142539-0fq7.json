@@ -1,0 +1,46 @@
+{
+  "run_id": "run-20261218142539-0fq7",
+  "phase": "baseline",
+  "checked_at": "2026-12-18T14:25:39.397Z",
+  "observations": [
+    {
+      "id": "mayak",
+      "name": "Маяк",
+      "url": "http://127.0.0.1:8765/sources/mayak",
+      "checked_at": "2026-12-18T14:25:39.373Z",
+      "status": "ok",
+      "price": 1200,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "evidence": "<strong>1 200</strong> <span>₽ / день</span>",
+      "http_status": 200
+    },
+    {
+      "id": "punkt",
+      "name": "Пункт",
+      "url": "http://127.0.0.1:8765/sources/punkt",
+      "checked_at": "2026-12-18T14:25:39.388Z",
+      "status": "ok",
+      "price": 1500,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "evidence": "<strong>1 500</strong> <span>₽ / день</span>",
+      "http_status": 200
+    },
+    {
+      "id": "sosny",
+      "name": "Сосны",
+      "url": "http://127.0.0.1:8765/sources/sosny",
+      "checked_at": "2026-12-18T14:25:39.397Z",
+      "status": "ok",
+      "price": 900,
+      "currency": "RUB",
+      "unit": "день",
+      "available": true,
+      "evidence": "<strong>900</strong> <span>₽ / день</span>",
+      "http_status": 200
+    }
+  ]
+}

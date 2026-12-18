@@ -1,0 +1,4 @@
+id,name,url,unit,currency
+mayak,Маяк,http://127.0.0.1:8765/sources/mayak,день,RUB
+punkt,Пункт,http://127.0.0.1:8765/sources/punkt,день,RUB
+sosny,Сосны,http://127.0.0.1:8765/sources/sosny,день,RUB
